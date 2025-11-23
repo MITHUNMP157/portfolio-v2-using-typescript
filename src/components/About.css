@@ -1,0 +1,33 @@
+.about-section {
+  color: #102a43;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  margin: 0 auto;
+  line-height: 1.8;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
+}
+
+.about-section h2 {
+  text-align: center;
+  color: #ff6666;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-section p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.about-section strong {
+  color: #ff8080;
+}
+
+.about-quote {
+  text-align: center;
+  font-style: italic;
+  margin-top: 2rem;
+  color: #1e6ceb;
+  border-left: 4px solid #ff6666;
+  padding-left: 1rem;
+}
